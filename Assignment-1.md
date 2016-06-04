@@ -1,5 +1,3 @@
-# Assignment 1
-
 * Social Part - "Mom got me a new computer"
 
 Implement the following pattern matching algorithms: Brute-force, Sunday, a version of KMP, a version of FSM, a version of Rabin-Karp.
