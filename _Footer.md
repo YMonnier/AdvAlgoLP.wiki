@@ -1,2 +1,4 @@
 -------------------
-www.yseemonnier.com
+[email](contact@yseemonnier.com)
+
+[personal website](www.yseemonnier.com)
