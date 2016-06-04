@@ -1,6 +1,6 @@
 > Real Time: Calculation execution time of algorimth (including time used by other programs) so it will seem to take more time when your computer is busy doing other stuff.
 
-0. Execution
+0. [Execution](#Execution)
 1. Brute-Force
 2. Sunday
 3. KMP
