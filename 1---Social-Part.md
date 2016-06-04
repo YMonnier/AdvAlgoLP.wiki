@@ -1,5 +1,51 @@
 > Real Time: Calculation execution time of algorimth (including time used by other programs) so it will seem to take more time when your computer is busy doing other stuff.
 
+0. Execution
+1. Brute-Force
+2. Sunday
+3. KMP
+4. FSM
+5. Rabin-Karp
+
+### Execution
+
+To execute all algorithms: 
+* `git clone git@github.com:YMonnier/AdvAlgoLP.git`
+* `cd Assignment1/Social`
+* change text and pattern into `main.py`
+* `python main.py`
+
+Output: 
+
+``` python
+	==> Pattern :: unapproachable
+	==> Pattern Length :: 14
+*************************************************
+************* Brute Force Algorithm *************
+*************************************************
+	==> Execution time: 0.00969910621643 seconds
+	==> 1 matchings
+**************************************************
+**************** Sunday Algorithm ****************
+**************************************************
+	==> Execution time: 0.0243558883667 seconds
+	==> 1 matchings
+*************************************************
+***************** KMP Algorithm *****************
+*************************************************
+	==> Execution time: 0.010568857193 seconds
+	==> 1 matchings
+*************************************************
+***************** FSM Algorithm *****************
+*************************************************
+	==> Execution time: 0.0167770385742 seconds
+	==> 1 matchings
+*************************************************
+************* Rabin-Karp Algorithm **************
+*************************************************
+	==> Execution time: 0.0702619552612 seconds
+	==> 1 matchings
+```
 
 Brute-Force Search Matching
 ---------------------------
@@ -48,13 +94,20 @@ def bruteForce(T, P):
 ```
 #### Results
 
-| Patterns        | Length           | Matching  |
-| --------------- |:-------------:| -----:|
-| of      | right-aligned | $1600 |
-| of      | right-aligned | $1600 |
-| of      | right-aligned | $1600 |
-| of      | right-aligned | $1600 |
-| of      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+From the online book: [The Adventure of the Speckled Band](http://www.textfiles.com/etext/FICTION/speckldb.txt)
 
+| Patterns        | Length | Matching  |
+| --------------- |:------:| ---------:|
+| of              | 2      | 293       |
+| his             | 3      | 150       |
+| than            | 4      | 15        |
+| which           | 4      | 95        |
+| cannot          | 6      | 8         |
+| perhaps         | 7      | 8         |
+| terrible        | 8      | 6         |
+| whispered       | 9      | 3         |
+| ventilator      | 10     | 15        |
+| communicate     | 11     | 3         |
+| dark-lantern    | 12     | 2         |
+| investigation   | 13     | 3         |
+| unapproachable  | 14     | 1         |
