@@ -1,13 +1,13 @@
 > Real Time: Calculation execution time of algorimth (including time used by other programs) so it will seem to take more time when your computer is busy doing other stuff.
 
-0. [Execution](#Execution)
-1. Brute-Force
+0. [Execution](#execution)
+1. [Brute-Force](#bruteforce)
 2. Sunday
 3. KMP
 4. FSM
 5. Rabin-Karp
 
-### Execution
+### <a name="execution"></a>Execution
 
 To execute all algorithms: 
 * `git clone git@github.com:YMonnier/AdvAlgoLP.git`
@@ -47,7 +47,7 @@ Output:
 	==> 1 matchings
 ```
 
-Brute-Force Search Matching
+<a name="bruteforce"></a> Brute-Force Search Matching
 ---------------------------
 
 The principles of brute force string matching are quite simple. Brute-Force Algorithm match the string character by character (Text) until matched (Pattern)
