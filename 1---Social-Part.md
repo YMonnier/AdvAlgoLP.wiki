@@ -1,5 +1,3 @@
-#Social Part
-
 Brute-Force
 -----------
 
