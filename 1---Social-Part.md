@@ -1,3 +1,5 @@
+Introduction: [here](https://github.com/YMonnier/AdvAlgoLP/wiki/Assignment-1)
+
 > Real Time: Calculation execution time of algorimth (including time used by other programs) so it will seem to take more time when your computer is busy doing other stuff.
 
 0. [Execution](#execution)
