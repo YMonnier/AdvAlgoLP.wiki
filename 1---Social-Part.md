@@ -17,7 +17,7 @@ Implement the following pattern matching algorithms: Brute-force, Sunday, a vers
 
 To execute all algorithms: 
 * `git clone git@github.com:YMonnier/AdvAlgoLP.git`
-* `cd Assignment1/Social`
+* `cd AdvAlgoLP/Assignment1/Social`
 * change text and pattern into `main.py`
 * `python main.py`
 
