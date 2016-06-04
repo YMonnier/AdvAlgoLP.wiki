@@ -5,6 +5,9 @@ Implement the following pattern matching algorithms: Brute-force, Sunday, a vers
 
 
 > Real Time: Calculation execution time of algorimth (including time used by other programs) so it will seem to take more time when your computer is busy doing other stuff.
+Reference: 
+* [Introduction to Algorithms](https://mitpress.mit.edu/books/introduction-algorithms), Third Edition By Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein
+
 
 0. [Execution](#execution)
 1. [Brute-Force](#bruteforce)
