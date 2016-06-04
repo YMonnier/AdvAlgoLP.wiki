@@ -1,1 +1,4 @@
-Welcome to the AdvAlgoLP wiki!
+#AdvAlgoLP Report
+
+* Assignment 1
+* Assignment 2
