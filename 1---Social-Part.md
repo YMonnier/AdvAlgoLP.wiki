@@ -1,4 +1,8 @@
-Introduction: [here](https://github.com/YMonnier/AdvAlgoLP/wiki/Assignment-1)
+**Social Part** - "Mom got me a new computer"
+
+Implement the following pattern matching algorithms: Brute-force, Sunday, a version of KMP, a version of FSM, a version of Rabin-Karp. Compare their all runing times on a chapter of a book, with small and large pattern.
+
+
 
 > Real Time: Calculation execution time of algorimth (including time used by other programs) so it will seem to take more time when your computer is busy doing other stuff.
 
