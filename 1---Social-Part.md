@@ -18,6 +18,7 @@ Implement the following pattern matching algorithms: Brute-force, Sunday, a vers
 > References:
 > * [Introduction to Algorithms](https://mitpress.mit.edu/books/introduction-algorithms), Third Edition By Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein
 > * [Strings and Pattern Matching](https://www.cs.purdue.edu/homes/ayg/CS251/slides/chap11.pdf)
+> * [Stackoverflow](http://stackoverflow.com)
 
 
 ### Summary
@@ -100,16 +101,6 @@ Pattern = "AAAH"
 ```
 
 #### Implementation
-##### Pseudo Code 
-```
-do
-   if (text letter == pattern letter)
-      compare next letter of pattern to next letter of text
-   else
-      move pattern down text by one letter 
-while (entire pattern found or end of text)
-```
-
 ##### Python
 ```python
 """
@@ -136,9 +127,9 @@ def bruteForce(T, P):
 ```
 #### Results
 
-| Patterns        | Length | Matching  |
-| --------------- |:------:| ---------:|
-| of              | 2      | 293       |
+| Patterns        | Length | Matching  | 
+| --------------- |:------:| ---------:| 
+| of              | 2      | 293       | 
 | his             | 3      | 150       |
 | than            | 4      | 15        |
 | which           | 5      | 95        |
@@ -157,23 +148,90 @@ def bruteForce(T, P):
 ---------------------------
 
 #### Implementation
-##### Pseudo Code 
 ##### Python
 #### Results
 
 <a name="kmp"></a> Knuth-Morris-Pratt Search Matching
 ---------------------------
 
+Knuth-Morris-Pratt Algorithm resides in a preprocessing chain, which provides enough information to determine where to continue to search for non-correspondance. This allow the algorithm to not re-examine the characters that were previously checked and therefore limit the number of necessary comparisons.
+
+```
+
+Text    = "ABRA ABRACAD ABRACADABRA"
+Pattern = "ABRACADABRA"
+
+1- 
+              1         2
+j - 012345678901234567890123
+t - ABRA ABRACAD ABRACADABRA
+p - ABRACADABRA                      | unmatched
+i - 01234567890
+
+2- 
+              1         2
+j - 012345678901234567890123
+t - ABRA ABRACAD ABRACADABRA
+p -    ABRACADABRA                   | unmatched
+i -    01234567890
+              
+3- 
+              1         2
+j - 012345678901234567890123
+t - ABRA ABRACAD ABRACADABRA
+p -              ABRACADABRA         | MATCHED
+i -              01234567890
+              
+```
+
 #### Implementation
-##### Pseudo Code 
 ##### Python
+``` python
+'''
+	Table-building
+	@param P: The candidate to do the search
+'''
+def preprocessing(P):
+	m = len(P)
+	pi = [0] * m
+	k = 0
+	for q in range(1,m):
+		while k > 0 and P[k] != P[q]:
+			k = pi[k]
+		if P[k] == P[q]:
+			k = k + 1
+		pi[q] = k
+	return pi
+
+
+'''
+	@param T: The search area
+	@param P: The candidate to do the search
+'''
+def KMP(T, P):
+	# Preprocessing
+	pi = preprocessing(P)
+
+	shifts = []
+	n = len(T)
+	m = len(P)
+ 	q = 0 # number of characters matched
+	for i in range(1, n): # scan the text from left to right
+		while q > 0 and T[i] != P[q]:
+			q = pi[q] # next character does not match
+		if T[i] == P[q]:
+			q += 1 # next character matches
+		if q == m: # is all of P matched
+ 			shifts.append(i - (m-1))
+			q = 0
+	return shifts
+```
 #### Results
 
 <a name="fsm"></a> Finite State Machine Search Matching
 ---------------------------
 
 #### Implementation
-##### Pseudo Code 
 ##### Python
 #### Results
 
@@ -223,12 +281,41 @@ hash_t = hash value of first M letters in body of text
 do
    if (hash_p == hash_t)
       brute force comparison of pattern and selected section of text
-   hash_t = hash value of next section of text, one character over 
+   hash_t = hash value of next section of text, one character over (rolling hash)
 while (end of text or brute force comparison == true)
 ```
 ##### Python
 ``` python
-
+'''
+   @param T: The search area
+   @param P: The candidate to do the search
+'''
+def rabinKarp(T, P):
+	n = len(T)
+	m = len(P)
+	d = 257
+	q = 11
+	h = pow(d,m-1)%q
+	hash_p = 0
+	hash_t = 0
+	shifts = []
+	for i in range(m): # preprocessing (hash)
+		hash_p = (d * hash_p + ord(P[i])) % q
+		hash_t = (d * hash_t + ord(T[i])) % q
+	for s in range(n - m + 1): # matching
+		if hash_p == hash_t: # if match
+			match = True
+			for i in range(m):
+				if P[i] != T[s + i]:
+					match = False
+					break
+			if match:
+				shifts.append(s)
+		if s < n-m: # substract first text letter hash and add last hash letter
+			hash_t = (hash_t - h * ord(T[s])) % q
+			hash_t = (hash_t * d + ord(T[s + m])) % q
+			hash_t = (hash_t + q) % q
+	return shifts
 ```
 #### Results
 
