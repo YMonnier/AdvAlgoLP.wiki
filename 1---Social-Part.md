@@ -126,7 +126,7 @@ def bruteForce(T, P):
 	return shifts
 ```
 #### Results
-![Brute-Force](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/bruteforce.png =300x300)
+![Brute-Force](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/bruteforce.png)
 
 
 <a name="sunday"></a> Sunday Search Matching
@@ -369,24 +369,9 @@ def rabinKarp(T, P):
 ```
 #### Results
 
-![Brute-Force](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/rabinkarp.png =400x400)
-
-| Patterns        | Length | Matching  | 
-| --------------- |:------:| ---------:| 
-| of              | 2      | 293       | 
-| his             | 3      | 150       |
-| than            | 4      | 15        |
-| which           | 5      | 95        |
-| cannot          | 6      | 8         |
-| perhaps         | 7      | 8         |
-| terrible        | 8      | 6         |
-| whispered       | 9      | 3         |
-| ventilator      | 10     | 15        |
-| communicate     | 11     | 3         |
-| dark-lantern    | 12     | 2         |
-| investigation   | 13     | 3         |
-| unapproachable  | 14     | 1         |
+![Brute-Force](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/rabinkarp.png)
 
 
 <a name="conclusion"></a> Conclusion
 ---------------------------
+
