@@ -281,6 +281,45 @@ def KMP(T, P):
 
 #### Implementation
 ##### Python
+
+``` python
+'''
+	Preprocessing
+	@param P: The candidate to do the search
+'''
+def computeTransition(P):
+	m = len(P)
+	alphabet = string.ascii_letters + string.punctuation + string.digits + string.whitespace
+	trans = [{c:0 for c in alphabet} for i in range(m)]
+	for q in range(m):
+		for c in alphabet:
+			k = min(m, q+1)
+			while P[:k] != (P[:q]+c)[-k:]:
+				k-=1
+			trans[q][c]=k
+	return trans
+
+
+'''
+	Finite State Machine Algorithm
+	@param T: The search area
+	@param P: The candidate to do the search
+'''
+def FSM(T, P):
+	#Preprocessing
+	trans = computeTransition(P)
+
+	shifts = []
+	m = len(P)
+	n = len(T)
+	q = 0
+	for i in range(0, n):
+		q = trans[q][T[i]]
+		if q == m:			
+			shifts.append(i-m+1)
+			q = 0
+	return shifts
+```
 #### Results
 
 ![FSM](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/FSM.png)
