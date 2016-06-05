@@ -126,6 +126,7 @@ def bruteForce(T, P):
 	return shifts
 ```
 #### Results
+![Brute-Force](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/bruteforce.png)
 
 | Patterns        | Length | Matching  | 
 | --------------- |:------:| ---------:| 
