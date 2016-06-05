@@ -375,4 +375,24 @@ def rabinKarp(T, P):
 <a name="conclusion"></a> Conclusion
 ---------------------------
 
-![Conclusion](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/conclusion.png)
+#### Realm-Time graph lgorithms
+
+![Conclusion](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/Conclusion.png)
+
+#### Table of pattern tested
+
+|Patterns|Length|Matching|
+|--------|------|--------|
+of	|2|	293
+his	|3|	150
+than	|4|	15
+which	|5|	95
+cannot	|6|	8
+perhaps	|7|	8
+terrible	|8|	6
+whispered	|9|	3
+ventilator	|10|	15
+communicate	|11|	3
+dark-lantern	|12|	2
+investigation	|13|	3
+unapproachable	|14|	1
