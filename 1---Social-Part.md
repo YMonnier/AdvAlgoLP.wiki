@@ -11,10 +11,10 @@ Reference:
 
 0. [Execution](#execution)
 1. [Brute-Force](#bruteforce)
-2. Sunday
-3. KMP
-4. FSM
-5. Rabin-Karp
+2. [Sunday](#sunday)
+3. [KMP](#kmp)
+4. [FSM](#fsm)
+5. [Rabin-Karp](#rb)
 
 ### <a name="execution"></a>Execution
 
@@ -120,3 +120,36 @@ From the online book: [The Adventure of the Speckled Band](http://www.textfiles.
 | dark-lantern    | 12     | 2         |
 | investigation   | 13     | 3         |
 | unapproachable  | 14     | 1         |
+
+
+<a name="sunday"></a> Sunday Search Matching
+---------------------------
+
+#### Implementation
+##### Pseudo Code 
+##### Python
+#### Results
+
+<a name="kmp"></a> Knuth-Morris-Pratt Search Matching
+---------------------------
+
+#### Implementation
+##### Pseudo Code 
+##### Python
+#### Results
+
+<a name="fsm"></a> Finite State Machine Search Matching
+---------------------------
+
+#### Implementation
+##### Pseudo Code 
+##### Python
+#### Results
+
+<a name="rb"></a> Rabin-Karp Search Matching
+---------------------------
+
+#### Implementation
+##### Pseudo Code 
+##### Python
+#### Results
