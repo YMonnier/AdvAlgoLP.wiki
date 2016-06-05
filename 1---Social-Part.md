@@ -210,7 +210,7 @@ hash_t = 46 ('ABDA')
    hash_t = 100               | hash value of next section. ('AAAH')
 
 3- ABDAAAHDF                  |
-      AAAH                    | 76 == 100, matched
+      AAAH                    | 100 == 100, matched
 
 ```
 
