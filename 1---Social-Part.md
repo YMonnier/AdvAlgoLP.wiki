@@ -194,7 +194,7 @@ def sunday(T, P):
 
 #### Results
 
-![Brute-Force](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/sunday.png =400x400)
+![Sunday](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/sunday.png)
 
 
 <a name="kmp"></a> Knuth-Morris-Pratt Search Matching
@@ -274,7 +274,7 @@ def KMP(T, P):
 ```
 #### Results
 
-![Brute-Force](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/KMP.png =400x400)
+![KMP](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/KMP.png)
 
 <a name="fsm"></a> Finite State Machine Search Matching
 ---------------------------
@@ -283,7 +283,7 @@ def KMP(T, P):
 ##### Python
 #### Results
 
-![Brute-Force](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/FSM.png =400x400)
+![FSM](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/FSM.png)
 
 <a name="rb"></a> Rabin-Karp Search Matching
 ---------------------------
@@ -369,9 +369,10 @@ def rabinKarp(T, P):
 ```
 #### Results
 
-![Brute-Force](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/rabinkarp.png)
+![Rabin-Karp](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/rabinkarp.png)
 
 
 <a name="conclusion"></a> Conclusion
 ---------------------------
 
+![Conclusion](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/conclusion.png)
