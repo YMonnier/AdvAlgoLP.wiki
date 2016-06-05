@@ -5,8 +5,12 @@ Implement the following pattern matching algorithms: Brute-force, Sunday, a vers
 
 
 > Real Time: Calculation execution time of algorimth (including time used by other programs) so it will seem to take more time when your computer is busy doing other stuff.
-Reference: 
-* [Introduction to Algorithms](https://mitpress.mit.edu/books/introduction-algorithms), Third Edition By Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein
+
+> All tests were done from this online book: [The Adventure of the Speckled Band](http://www.textfiles.com/etext/FICTION/speckldb.txt)
+
+
+> References:
+> * [Introduction to Algorithms](https://mitpress.mit.edu/books/introduction-algorithms), Third Edition By Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein
 
 
 0. [Execution](#execution)
@@ -15,13 +19,14 @@ Reference:
 3. [KMP](#kmp)
 4. [FSM](#fsm)
 5. [Rabin-Karp](#rb)
+6. [Conclusion](#conclusion)
 
 ### <a name="execution"></a>Execution
 
 To execute all algorithms: 
 * `git clone git@github.com:YMonnier/AdvAlgoLP.git`
 * `cd AdvAlgoLP/Assignment1/Social`
-* change text and pattern into `main.py`
+* change text and pattern into `main.py` (`s` and `pattern` variable)
 * `python main.py`
 
 Output: 
@@ -103,14 +108,12 @@ def bruteForce(T, P):
 ```
 #### Results
 
-From the online book: [The Adventure of the Speckled Band](http://www.textfiles.com/etext/FICTION/speckldb.txt)
-
 | Patterns        | Length | Matching  |
 | --------------- |:------:| ---------:|
 | of              | 2      | 293       |
 | his             | 3      | 150       |
 | than            | 4      | 15        |
-| which           | 4      | 95        |
+| which           | 5      | 95        |
 | cannot          | 6      | 8         |
 | perhaps         | 7      | 8         |
 | terrible        | 8      | 6         |
@@ -153,3 +156,6 @@ From the online book: [The Adventure of the Speckled Band](http://www.textfiles.
 ##### Pseudo Code 
 ##### Python
 #### Results
+
+<a name="conclusion"></a> Conclusion
+---------------------------
