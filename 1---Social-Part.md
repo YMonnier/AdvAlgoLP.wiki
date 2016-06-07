@@ -132,6 +132,60 @@ def bruteForce(T, P):
 <a name="sunday"></a> Sunday Search Matching
 ---------------------------
 
+The special feature of Sunday Algorithm is on preprocessing. Creation of array which, for each symbol of the alphabet, stores the position of its rightmost occurrence in the pattern.
+
++ Algorithm performs just O(n/m) comparisons
+
+```
+Text    = "bamamaababa"
+Pattern = "mama"
+
+# Preprocessing
+occ = ['a' = 3, 
+       b = -1,
+       c = -1, 
+       d = -1, 
+       ...,
+       l = -1, 
+       m = 2, 
+       n = -1, 
+       o = -1
+       ,... next alphabet]
+
+# Algorithm
+
+1.
+          1
+01234567890
+bamamaababa
+mama                | i = 0, check if mama match. Unmatched, i = i + length(Pattern)
+                    | i = 4
+                    | i < length(Text): i = i - occ[i] (m: 2)
+
+2.
+          1
+01234567890
+bamamaababa
+  mama              | i = 2, check if mama match. MATCHED! i = i + length(Pattern)
+                    | i = 6
+                    | i < length(Text): i = i - occ[i] (a: 3)
+
+3.
+          1
+01234567890
+bamamaababa
+   mama             | i = 3, check if mama match. Unmatched! i = i + length(Pattern)
+                    | i = 7
+                    | i < length(Text): i = i - occ[i] (b: -1)
+
+4.
+          1
+01234567890
+bamamaababa
+       mama         | i = 8, check if mama match. Unmatched!
+
+```
+
 #### Implementation
 ##### Python
 
