@@ -201,7 +201,8 @@ def preprocessing(P):
 	# each character of the alphabet 
 	for char in alphabet:
 		occ[char] = -1
-
+        
+	# Store for each patter's character the rightmost index
 	for i in range(m): 
 		char = P[i]
 		occ[char] = i
