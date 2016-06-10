@@ -489,3 +489,6 @@ communicate	|11|	3
 dark-lantern	|12|	2
 investigation	|13|	3
 unapproachable	|14|	1
+para0.txt|290|1
+para1.txt|517|1
+para2.txt|130|1
