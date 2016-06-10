@@ -6,14 +6,18 @@ Your algorithm should replace slow modulo prime operations with faster bitwise m
 
 Maximum space allowed to use except for the space to hold the picture and the set structure is O(M+N).
 
+> References:
+> * Teacher!
+
 ### Summary
 
 0. [Execution](#execution)
 1. [Idea](#idea)
+3. [Implementation](#implementation)
 
 ### <a name="execution"></a>Execution
 
-To execute all algorithms: 
+To execute the algorithm: 
 * `git clone git@github.com:YMonnier/AdvAlgoLP.git`
 * `cd AdvAlgoLP/Assignment1/Premium`
 * change image path into the `main.py`
@@ -33,3 +37,7 @@ Instead of using a string, we will use a **two-dimensional** array which contain
 And we will apply a double hash from the image.
 
 ![Pic4](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Premium/Screenshots/grid4.png)
+
+### <a name="implementation"></a>Implementation
+
+####Python
