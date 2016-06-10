@@ -5,3 +5,29 @@ Devise a version of Rabin-Karp algorithm which will check if for a given picture
 Your algorithm should replace slow modulo prime operations with faster bitwise mask &amp;'s (as described in the class). Do make sure that the RT is at most linear in the number of pixels in the text (in the same sense as in the case of classical RK).
 
 Maximum space allowed to use except for the space to hold the picture and the set structure is O(M+N).
+
+### Summary
+
+0. [Execution](#execution)
+1. [Idea](#idea)
+
+### <a name="execution"></a>Execution
+
+To execute all algorithms: 
+* `git clone git@github.com:YMonnier/AdvAlgoLP.git`
+* `cd AdvAlgoLP/Assignment1/Premium`
+* change image path into the `main.py`
+* `python main.py`
+
+### <a name="idea"></a>Idea
+
+![Grid1](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Premium/Screenshots/grid1.png)
+![Grid2](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Premium/Screenshots/grid2.png)
+
+Rabin-Karp algorithm uses a hash function to speed up the search.
+
+Instead of use a string, we will use a two-dimensional array which contains pixel( tuple(Red,Green,Blue,Alpha) ).
+
+![Grid3](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Premium/Screenshots/grid3.png)
+
+And we will hash column by column 
