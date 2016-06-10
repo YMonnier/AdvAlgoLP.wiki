@@ -44,7 +44,14 @@ An example of pattern:
 
 To follow the Rabin-Karp idea, we will apply a double hash from the image: 
 
-![Pic4](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Premium/Screenshots/grid4.png)
+```
+K = 4
+
+
+```
+
+![Pic4](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Premium/Screenshots/grid4.png) ![Pic5](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Premium/Screenshots/grid5.png)
+
 
 ### <a name="implementation"></a>Implementation
 
