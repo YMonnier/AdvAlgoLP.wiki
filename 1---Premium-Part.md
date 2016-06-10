@@ -26,8 +26,10 @@ To execute all algorithms:
 
 Rabin-Karp algorithm uses a hash function to speed up the search.
 
-Instead of use a string, we will use a two-dimensional array which contains pixel( tuple(Red,Green,Blue,Alpha) ).
+Instead of using a string, we will use a **two-dimensional** array which contains pixel: **tuple(Red,Green,Blue,Alpha)**. This array represent the image given in input. The module Image from [Python Imaging Library](http://www.pythonware.com/products/pil/) allows to parse/manipulate an image.
 
 ![Grid3](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Premium/Screenshots/grid3.png)
 
-And we will hash column by column 
+And we will apply a double hash from the image.
+
+![Pic4](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Premium/Screenshots/grid4.png)
