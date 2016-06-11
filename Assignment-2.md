@@ -1,4 +1,4 @@
-### **Social Part**
+### **[Social Part](https://github.com/YMonnier/AdvAlgoLP/wiki/2---Social-Part)**
 
 Triwizard Tournament (TT)
 
