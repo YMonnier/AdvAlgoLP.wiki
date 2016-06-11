@@ -1,4 +1,4 @@
-#AdvAlgoLP Report
+#Advanced Algorithms Report
 
 Advanced Algorithm - University Of Lodz | Poland
 
