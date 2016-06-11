@@ -21,7 +21,7 @@ Your task as the tournament supervisor is:
 To execute the labyrinth: 
 * `git clone git@github.com:YMonnier/AdvAlgoLP.git`
 * `cd AdvAlgoLP/Assignment2/Social`
-* add/remove nodes/edges into `Supervisor.py`
+* manage your graph into the `Supervisor.py`
 * `python Supervisor.py`
 
 ### <a name="implementation"></a>Implementation
