@@ -21,3 +21,30 @@ To execute the sitting table:
 * `python SeatingPlan.py `
 
 ### <a name="implementation"></a>Implementation
+
+We have a list of invited guest: 
+ - Michel
+ - Vero
+ - Yann
+ - Jose
+ - Georges
+ - Peter
+
+and a list of "who doesn't like whom":
+
+|Guest   |Dislike|
+|--------|-------|
+Michel|Veronique
+Vero|Michel
+Georges|Vero, Yann
+Jose|Georges
+Peter|Michel
+Yann|Peter
+
+Below a directed graph which represents all data.
+
+![Graph](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment2/SocialPlus/Screenshots/GraphT.png)
+
+We apply for instance, **Depth First Search Algorithm** on the graph. We will start with the 'Jose' node.
+By applying the DFS algorimth, we will make a pi table(predecessor), for example we have node A, B and edge A-->B, the pi table means **A is the predecessor of B** so **A dislike B**. 
+ 
