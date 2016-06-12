@@ -47,4 +47,34 @@ Below a directed graph which represents all data.
 
 We apply for instance, **Depth First Search Algorithm** on the graph. We will start with the 'Jose' node.
 By applying the DFS algorimth, we will make a pi table(predecessor), for example we have node A, B and edge A-->B, the pi table means **A is the predecessor of B** so **A dislike B**. 
+
+When we want to assign a guest to a table, we check if his predecessor is not on a table.
+
+#### Python
+``` python
+
+	# Table of table (Table1, Table2, GetOut)
+	tables = ([], [], [])
+
+	# pi table (list of predecessor)
+	pi = {n:[] for n in graph}
+
+	# Depth First Algorithm for each node,	
+	for person in graph: # because, some nodes can be not connected
+		if not graph[person].visited:
+			stack = []
+			stack.append(person)
+			pi[person].append(person)
+			
+			while stack != []:
+				dislike_p = stack.pop()
+				if not graph[dislike_p].visited:
+					graph[dislike_p].visited = True
+					add_person(dislike_p, pi[dislike_p], tables)
+					for n in graph[dislike_p].neighbors:
+						pi[n.name].append(dislike_p)
+						stack.append(n.name)
+
+```
+
  
