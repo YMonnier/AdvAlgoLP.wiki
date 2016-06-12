@@ -10,7 +10,7 @@ Your task as the tournament supervisor is:
 (in corridors per minute) predict which of them will reach the exit first. 
  * Assume that the magical wands used in the play are capable of guiding the wizards to the exit along a shortest possible path.
 
-### **Social Plus** - Family party
+### **[Social Plus](https://github.com/YMonnier/AdvAlgoLP/wiki/2---Social-Plus-Part)** - Family party
 
 Your beloved aunt Petunia is throwing her namesday party, to which as usual, she invites all the family.
 There are however some animosities in the family. Aunt's idea is to have two separate tables for quest during the party, so that no two disliking one another pair of people will sit at the same table.
