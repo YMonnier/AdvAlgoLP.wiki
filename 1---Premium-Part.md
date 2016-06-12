@@ -42,7 +42,7 @@ An example of pattern:
 
 ![Grid3](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Premium/Screenshots/grid3.png)
 
-To follow the Rabin-Karp idea, we will apply a double hash from the image: 
+To follow the Rabin-Karp idea, we will apply a double hash from the image. Each column will be hash, then hash column's sum: 
 
 ![Pic4](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Premium/Screenshots/grid4.png) ![Pic5](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Premium/Screenshots/grid5.png)
 
@@ -85,7 +85,7 @@ def rabinKarp(image, K):
 		for x in range(K): # Hash current image 0 to K size
 			hash_p += hash(imgPix, x, y, K, K - x)
 
-		for x in xrange(width - K + 1): # for each column
+		for x in range(width - K + 1): # for each column
 			if hash_p == hash_k: # Same hash code
 				if bruteForce(imgPix, x, y, K, cornerX) == K**2: # apply brute-force
 					shifts.append((x, y))
