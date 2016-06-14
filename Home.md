@@ -1,6 +1,6 @@
 #Advanced Algorithms Report
 
-Advanced Algorithm - University Of Lodz | Poland
+University Of Lodz | Poland
 
 * [Assignment 1](https://github.com/YMonnier/AdvAlgoLP/wiki/Assignment-1)
      1. [Social](https://github.com/YMonnier/AdvAlgoLP/wiki/1---Social-Part)
