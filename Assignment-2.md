@@ -19,7 +19,7 @@ There are however some animosities in the family. Aunt's idea is to have two sep
  * your task, as your aunt's dear little sausage computer genius, is to set up a "sitting scheme". **Using DFS algorithm is a part of task requirement**
  * Make sure you are using a nonrecursive solution.
 
-### **Premium Part** - "In the Labyrinth He Dwells"
+### **[Premium Part](https://github.com/YMonnier/AdvAlgoLP/wiki/2---Premium-Part)** - "In the Labyrinth He Dwells"
 
 
 In the TT tasks assume that corridors may have different positive lengths, which are given in the labyrinth map.
