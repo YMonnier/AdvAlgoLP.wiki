@@ -34,7 +34,7 @@ and a list of "who doesn't like whom":
 
 |Guest   |Dislike|
 |--------|-------|
-Michel|Veronique
+Michel| Vero
 Vero|Michel
 Georges|Vero, Yann
 Jose|Georges
