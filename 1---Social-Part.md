@@ -254,7 +254,7 @@ def sunday(T, P):
 <a name="kmp"></a> Knuth-Morris-Pratt Search Matching
 ---------------------------
 
-Knuth-Morris-Pratt Algorithm resides in a preprocessing chain, which provides enough information to determine where to continue to search for non-correspondance. This allow the algorithm to not re-examine the characters that were previously checked and therefore limit the number of necessary comparisons.
+Knuth-Morris-Pratt Algorithm resides in a preprocessing chain, which provides enough information to determine where to continue to search for non-correspondance. This allow the algorithm to not re-examine the characters that were previously checked and therefore limit the number of necessary comparisons. The preprocessing build a automaton(single array) with different states. If, we go to the final state, it means that an occurence has been found.
 
 ```
 
@@ -332,6 +332,8 @@ def KMP(T, P):
 
 <a name="fsm"></a> Finite State Machine Search Matching
 ---------------------------
+
+Finite State Machine search algorithm is almost the same method as KMP algorithm. Fro the pre-processing we use an two-dimensional array which represent the Finite Automata.
 
 #### Implementation
 ##### Python
@@ -468,7 +470,7 @@ def rabinKarp(T, P):
 <a name="conclusion"></a> Conclusion
 ---------------------------
 
-#### Realm-Time graph lgorithms
+#### Realm-Time graph algorithms
 
 ![Conclusion](https://raw.githubusercontent.com/YMonnier/AdvAlgoLP/master/Assignment1/Social/Screenshots/Conclusion.png)
 
